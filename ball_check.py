@@ -7,7 +7,7 @@ pyautogui.PAUSE = 0.5
 
 # Cấu hình vùng chứa các nút bấm Pokéball trên màn hình Discord của bạn
 # Hãy thay đổi các con số này cho khớp với tọa độ màn hình của bạn
-BALL_REGION = (485, 900, 396, 52)  
+BALL_REGION = (450, 784, 651, 153)  
 
 # Danh sách các loại bóng cần quét để kiểm tra
 BALL_TYPES = {
@@ -43,13 +43,13 @@ def test_mouse_movement():
                 print(f"✅ Tìm thấy {ball_name} tại tọa độ: {ball_center}")
                 
                 # Di chuyển chuột đến vị trí đó (duration từ 0.6 đến 1.0 giây để bạn kịp nhìn)
-                move_duration = random.uniform(0.6, 1.0)
+                move_duration = random.uniform(0.1, 0.3)  # Thời gian di chuyển chuột ngẫu nhiên để trông tự nhiên hơn
                 print(f"-> Đang rê chuột vào {ball_name} (mất {move_duration:.2f}s)...")
                 
                 pyautogui.moveTo(ball_center.x, ball_center.y, duration=move_duration)
                 
                 # Dừng lại tại đó 1.5 giây để bạn quan sát xem con trỏ chuột có chỉ đúng tâm nút không
-                time.sleep(0.5)
+                time.sleep(0.3)
                 
             else:
                 print(f"❌ Không tìm thấy quả {ball_name} nào trong vùng quét.")

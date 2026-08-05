@@ -41,7 +41,7 @@ def test_captcha_detection():
             # Kêu 5 tiếng pip pip để test loa
             for i in range(5):
                 print(f"Hú còi lần {i+1}...")
-                winsound.Beep(2500, 500)  # Tần số 2500Hz, kéo dài 400ms
+                winsound.Beep(2500, 500)  # Tần số 2500Hz, kéo dài 500ms
                 time.sleep(0.1)
                 
             print("\n=> Kết luận: Logic nhận diện Captcha hoạt động TỐT.")
